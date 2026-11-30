@@ -1,6 +1,9 @@
-### Hi, I'm Vraj.
-
-I'm a product designer from Vadodara, India, known online as **Vraj Sensei**. I design in Figma, then code the parts I can't let go of: the timing of a motion, the weight of a shadow, the way a button answers when you come close.
+<a href="https://github.com/prVraj">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prVraj/prvraj/main/dark_mode.svg">
+    <img alt="Vraj Parikh's GitHub profile card" src="https://raw.githubusercontent.com/prVraj/prvraj/main/light_mode.svg">
+  </picture>
+</a>
 
 ### See what I build
 
