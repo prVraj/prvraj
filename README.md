@@ -5,16 +5,6 @@
   </picture>
 </a>
 
-### See what I build
-
-<a href="https://impeccableui.vercel.app/docs">
-  <img src="./assets/see-what-i-build.png" width="100%" alt="Pieces from Impeccable UI: Hex-Login, Password-Strength, Framed-Upload, four animated buttons and Scratch-me." />
-</a>
-
-**[Impeccable UI](https://impeccableui.vercel.app)** is my free, open-source library of animated React components, buttons, page sections, animations and AI skills. Every piece ships with its code and two prompts for your AI tool: **Install** adds it exactly as you see it, and **Blend** fits it to your brand first.
-
-[Browse the library](https://impeccableui.vercel.app/docs) · [Source on GitHub](https://github.com/prVraj/Impeccable)
-
 ### Other stuff about me
 
 <a href="https://x.com/vrajsensei">
